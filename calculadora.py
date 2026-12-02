@@ -1,18 +1,4 @@
-"""
-Calculadora Alien 👽
-Estilo: fundo preto + verde neon, botões 3D.
 
-Requer apenas Python 3 (tkinter já vem incluso).
-Opcional: pip install pillow  -> redimensiona PNG com qualidade melhor.
-
-Execute:  python calculadora_alien.py
-
-IMAGEM (PNG):
-  - Coloque o arquivo PNG na mesma pasta do script
-  - Edite a linha CAMINHO_IMAGEM logo abaixo (ex.: "alien.png")
-  - A imagem é ajustada ao tamanho do quadro sem distorcer.
-  - Para mudar o tamanho do quadro, edite SLOT_W e SLOT_H.
-"""
 
 import ast
 import operator
